@@ -100,7 +100,7 @@
 
 (* [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://gokulnath1217.github.io/portfolio/) *)
 
-📧 **Email:** rajeskumarsv83@gmail.com@gmail.com
+📧 **Email:** rajeskumarsv83@gmail.com
 
 ---
 
